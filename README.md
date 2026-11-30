@@ -31,5 +31,5 @@ Bu proje, **Fırat Üniversitesi Teknoloji Fakültesi Yazılım Mühendisliği**
 * **Skor Takibi:** Geçilen her boru çifti için anlık puan hesaplama ve Game Over ekranı.
 
 ## Ekran Görüntüleri
-![Oyun Başlangıç / Oynanış Ekranı](screenshot1.png (2))
-![Oyun İçi Skor ve Engel Geçişi](screenshot2.png (2))
+![Oyun Başlangıç / Oynanış Ekranı](screenshot1.png%20(2).png)
+![Oyun İçi Skor ve Engel Geçişi](screenshot2.png%20(2).png)
